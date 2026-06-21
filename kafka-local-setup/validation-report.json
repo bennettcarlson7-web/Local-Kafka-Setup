@@ -1,0 +1,7 @@
+{
+  "compose_created": true,
+  "kafka_image": "apache/kafka:4.1.2",
+  "mode": "KRaft",
+  "topic": "orders",
+  "partitions": 3
+}
